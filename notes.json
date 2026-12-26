@@ -1,0 +1,16 @@
+{
+  "builds": [
+    {
+      "build": 46,
+      "date": "2026-12-26T22:48:00+05:30",
+      "items": [
+        { "category": "new", "text": "Astra Pilot desktop automation with Tier-1 Hinglish/English instant commands, streaming AI DSL, NVIDIA/Groq presets, Test API, and dual-mode Voice STT." },
+        { "category": "new", "text": "Offline 64-bit Windows .exe and .msi support preinstalled (wine64, winetricks, cabextract, bubblewrap) with isolated per-app prefixes." },
+        { "category": "improved", "text": "Unified macOS Tahoe / Sequoia Liquid Glass styling across all 8 themes (borderless 22px rounded glass, specular sheen, zero token leaks)." },
+        { "category": "improved", "text": "Capped systemd-journald logs (200M disk / 64M live RAM) and added RestartSec=3 crash-loop protection to user services." },
+        { "category": "fixed", "text": "Fixed astra-appbridge Bottles vs system Wine detection, mmap leak on large installers, 32-bit clear error message, and top-level drive_c app discovery." },
+        { "category": "fixed", "text": "Fixed Astra Pilot #N confirm-bypass, Qwen <think> streaming leak, McpClient buffer deadlock, and 60s mic recording safety cap." }
+      ]
+    }
+  ]
+}

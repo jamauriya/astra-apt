@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 17:43:26 +0000
+Description: Astra OS signed package updates
+Label: Astra OS
+Origin: Astra OS
+Suite: stable
+MD5Sum:
+ 3f62921d4abca1c066471807eeb637ac              185 Release
+ 7d5cf7e87ee3a0de5dfe1ee445ed0513           367496 main/binary-amd64/Packages
+ 45357e2d8c9291521ec3ade6b0b23bf2            99732 main/binary-amd64/Packages.gz
+SHA1:
+ 85138b9f135d90964114eb2947c951188e53edbe              185 Release
+ 7004d610b1e7da292ea47f680a9f2be9f8b56fbd           367496 main/binary-amd64/Packages
+ d5442048d885f7abaa752e1d1d173ef6396e4cfd            99732 main/binary-amd64/Packages.gz
+SHA256:
+ 1f740f557d771cbc407c434ec642a7a4b4f8ff203edceb8fcbc3f8e6b6034d37              185 Release
+ 6b66b8bdc2f1b38ef90483e54baf89bc70831f14affd74ecf6ecf4d52d54d2a8           367496 main/binary-amd64/Packages
+ cb9af34b1d807070ebe349394e9563cea29561dc79a076a10fbb38c32e7aca22            99732 main/binary-amd64/Packages.gz
+SHA512:
+ 1c57e83f24250771800efad628cf9a5c8fa63744933ac8948c99a0c69a8c5d2f4f623a301d1ca2a2309faeb036ce28d183f829a4a2a36e5a81c6135594c22a48              185 Release
+ 4476f57b736a1fa26bc5f3698f00db275020a498de9bb2f3e5ae58df236772df1bd41c99f897a62da812ec766f7349f93e749333458e8333605d94f051426b5b           367496 main/binary-amd64/Packages
+ 6e59befcf33efc452368debe2fc24719b7391e3195b170e054bc9d562bfdfb6f2bfb81a98edd45a84d48884a91dd961383858e31e81015374abf427bb4ddad11            99732 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iIsEARYKADMWIQRVnnApNYaJWgblN6kuUq5QwYuD2gUCay/8vhUcaW5mby52ZWVy
+ckBnbWFpbC5jb20ACgkQLlKuUMGLg9rzngEArGo8o7RnhlQxEuR5OviM8Mmc7J+I
+CgudP5RJFPt8l2QA+wRUZeQ3BNiWnHSWl6MmwNkNve76IJFNwB6BRHejdmwJ
+=O55k
+-----END PGP SIGNATURE-----
