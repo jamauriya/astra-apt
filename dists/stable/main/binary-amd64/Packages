@@ -8,10 +8,10 @@ Installed-Size: 80
 Depends: fasttrack-archive-keyring
 Filename: pool/main/anon-apt-sources-list_8.0-1+wildos1_all.deb
 Size: 33428
-MD5sum: 2db7ab9a22a5e55213abc9d5f495d5bd
-SHA1: 490a7faeb7d948b561552905cad9a049f6507671
-SHA256: a4f1529344405590f54b0945f0f489aa86804a6277f59dcc4315324249ca02a0
-SHA512: 1868b0be16bcb0df28a8f2fa73a27d541167df12e1eac45fdb40104882b012ffaa1c590a929da652c0e0d8178d6c43fe1436babb93677ec4183721e135f9426e
+MD5sum: 0ab788b2ab255a537a1298cfdc80b2f7
+SHA1: e04fecd9b4b951a6042818e920da1ec2bc9e642d
+SHA256: 6b20bc680eb8dac94f4cb14036eb59b00200aff22696696f5d365c3831eb45db
+SHA512: b5b1e87ab8ada68e5319d3ce557dfab1c98ee2344b6cd8621984829894fb4d5e93cbbcfda9cc22a724024953d157e8a78aa5368c8cb4fb9afa6e5deb5c1eea4d
 Homepage: https://github.com/Kicksecure/anon-apt-sources-list
 Description: Kicksecure APT and Flatpak Repository Configuration
  Configuring APT and Flatpak sources:
@@ -48,15 +48,15 @@ Version: 0.1.14
 Priority: optional
 Section: misc
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 712
+Installed-Size: 715
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), astra-ui (>= 0.1.46), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qt6-svg-plugins, astra-run, astra-fonts
 Recommends: osslsigncode, ca-certificates
 Filename: pool/main/astra-appbridge_0.1.14_amd64.deb
-Size: 159452
-MD5sum: 80d5d352fc53d644781ba4ed3cd9bd6a
-SHA1: 6f1befe74672ed37f00b86e9f8cebede0813ac80
-SHA256: da04be12df241b00a1feb366a011f4daac1b678d625abca7b032b11c72384f73
-SHA512: 0ff7e00d29076d89ac20e9dc3db6b565d8afd5de454730ed740e03517f752481b4b2e25f0ab55f6e47ab7e70064140caa7202327143e4f23474d0edb71f858d6
+Size: 161132
+MD5sum: c0948d3e4f01f61b87f20f35230288e7
+SHA1: 890ae85594b21b08531ac66aec79e20d07c82b15
+SHA256: 519a942c65ec006c145398b227f33fb0dd0996031b6da77e20828efd0779fd33
+SHA512: 8180bd50840d2675614f1b75673b004f5abe8057dc1f76f88d10a12b5647dafb4e192a55d6544ecf3bc9a1bf14d3e9214fb7da4b91112a8d5f9a7a726e7c65c0
 Description: Astra OS App Bridge for Windows programs
  Opens Windows programs and installers. Recognises common ones and points
  to their Astra OS versions in the Store, explains the few that can't run,
@@ -95,11 +95,11 @@ Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 3389
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6dbusaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6keychain1 (>= 0.13.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), init-system-helpers (>= 1.52), restic, udisks2, pkexec, astra-ui (>= 0.1.44), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, qt6-svg-plugins
 Filename: pool/main/astra-backup_0.1.16_amd64.deb
-Size: 631904
-MD5sum: 5a07850b4ce5185b33c3bbfb9d63dd4d
-SHA1: 0bbd3fe7b4e6f5caead3df2c9b0920d61068fc33
-SHA256: 9bbe75dd5ef6793f62042fff9a506b1b23ed58e8f75fc58aa016175bc04dc31b
-SHA512: 8e9dfce26c14302319f0442716cb90b8fc45c798a334254cee0a596b180345afc3865aeb038c473f72f39dfcb1c9fff1d8fa59669789969903c0d38a819a5da5
+Size: 631724
+MD5sum: 4939e7bc8e74ae467364e6820e4500c2
+SHA1: 3bd2ef5991232d219ea4d568d7b88141f72a1217
+SHA256: 0a5f7df0808f5f36246ebde17a9c24449cc44530c67812dfb5ef6bd2f8c52faa
+SHA512: 6eb16c230f57b228f9c66f8e41ca193ede6e9223fcaf8d37a8c62dca3932dec5a10a68fb01dad6d38f56847afed857d891d46a6a7f90a884cc4065aebb7ea13b
 Description: Astra OS Backup
  Backup keeps encrypted copies of your files on your own external drive,
  with restic. Every day at a time you choose it backs up your home
@@ -113,18 +113,18 @@ Description: Astra OS Backup
 
 Package: astra-base
 Architecture: all
-Version: 0.1.46
+Version: 0.1.52
 Priority: optional
 Section: metapackages
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 341
+Installed-Size: 346
 Depends: kicksecure-baremetal-cli, security-misc-desktop, network-manager, sudo, polkitd, locales, systemd-zram-generator, earlyoom, systemd-timesyncd, astra-zlib-ng
-Filename: pool/main/astra-base_0.1.46_all.deb
-Size: 76228
-MD5sum: 2a54828950500e5bd0996c10201d0b42
-SHA1: c94f95f385f4dd28e2b9354ba39834ebe4cd598b
-SHA256: 36219e381f364c139e5d4085cdb7f827a8a6a902c6fe8d73d5fe531cf310ce8d
-SHA512: 9e985904f6090655a80119bb90fd6e2f76dc0909f5e88a8950126b73679fe3a0504afa6f9e2f21a5fcddf3f11c07e073e211d5b963fbe67141ec4faf2d84138a
+Filename: pool/main/astra-base_0.1.52_all.deb
+Size: 78912
+MD5sum: 3d568fd4020dea914b7740d63d7f122a
+SHA1: fd6267eb8592797d4a1e3e52a8b935898fc5479e
+SHA256: b75cb6480406b1967d3d273b2da8871ac636870d610d8e445c1d0298d30d0626
+SHA512: 804d29d6fea6e0e56a80c0dfc4f306f1bd2f62ea37365155413d93e7c1e54b2c5f6845c1faa8d82561301956ad7739df03c205a738d18e1175dcc93a39d370a7
 Description: Astra OS base system
  Identity and security layer of Astra OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
@@ -132,20 +132,21 @@ Description: Astra OS base system
 
 Package: astra-branding
 Architecture: all
-Version: 0.1.223
+Version: 0.1.228
 Priority: optional
 Section: x11
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 127483
-Depends: dconf-gsettings-backend | gsettings-backend, astra-fonts, astra-ui (>= 0.1.50), astra-shell (>= 0.1.93), astra-helpers (>= 0.1.0), astra-overlays (>= 0.1.5), astra-desktop-view, kbd, astra-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
+Installed-Size: 209185
+Depends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), astra-fonts, astra-ui (>= 0.1.50), astra-shell (>= 0.1.93), astra-helpers (>= 0.1.0), astra-overlays (>= 0.1.5), astra-desktop-view, kbd, astra-fluent-icons, breeze, breeze-cursor-theme, sound-theme-freedesktop, plasma-workspace, kded6, libnotify-bin, pkexec, usbguard, iproute2, util-linux, plymouth, plymouth-label, libglib2.0-bin, python3-gi, sddm, qt-style-kvantum, kwin-wayland, qt6-svg-plugins, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtqml-workerscript, qml6-module-qt-labs-folderlistmodel, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-coreaddons, qml6-module-org-kde-kcmutils, plasma-desktop, kactivitymanagerd, baloo6, systemsettings, plasma-nm, plasma-pa, powerdevil, upower, bluedevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-pipewire, pipewire-bin, wireplumber, procps, libkf6config-bin, dbus-bin, kde-cli-tools, python3-speechd, speech-dispatcher, wl-clipboard
 Recommends: qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin
+Suggests: ydotool
 Conflicts: plasma-welcome
-Filename: pool/main/astra-branding_0.1.223_all.deb
-Size: 42492752
-MD5sum: 493d2768ffec152289793e2990fcf942
-SHA1: 38ad193e4db5d287a65a6c0ee8e4269942f83162
-SHA256: 6217b188453e542d83fc32224787b3e75ceea665505d63472ed9b53c9a828c7b
-SHA512: 1a71dd114515568a5e122df7e41edfedfddde4bc138225a8b1f8427c2f808605f6d5980b998eade844952e6d1b396638194a11115250ba6ffcf9524bc66cc2de
+Filename: pool/main/astra-branding_0.1.228_all.deb
+Size: 60526496
+MD5sum: 321980fb72e05c79517cd4b1789b0e98
+SHA1: 8cf634165faf4c037d0c39bebd80a0887e9456df
+SHA256: 37abb351196af5058723f8399ea3274c5e5711308ddb0b706513a46746deea1c
+SHA512: 949bfd090b957ebefbd007e0a342c43e28f0f12476d9559f56d9d016b0ea924a30405c2b1bc6cba32ba4bd3d7d8e47aba732eadb43313dc41f40e793c4dde564
 Description: Astra OS look and feel
  The Astra OS desktop as drawn in the Astra OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
@@ -217,11 +218,11 @@ Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 5754
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6idletime6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), init-system-helpers (>= 1.52), astra-ui (>= 0.1.16), astra-lighting (>= 0.2.0), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, qml6-module-qtqml, fonts-jetbrains-mono, liquidctl, python3, python3-dbus, python3-gi, python3-pil, dbus, polkitd, udev, libkf6service-bin
 Filename: pool/main/astra-cooler_0.1.17_amd64.deb
-Size: 1045752
-MD5sum: c45c0b37e59ec98b78bb55b53e2dee67
-SHA1: 03f9a0ea9987be4fd554fcd55093e1243152f7ad
-SHA256: cf31c020d5309a821d453cbbea6a6a52f2570986c10ea7f984b970d511e36486
-SHA512: 7a42f4e009fd0058203fe1e395958d5f35133a8474530c16112a9c199ca417b6be6fcef2a678ff28a9905c7bd148ae41b58b14bd3f505b79914b0087303618e8
+Size: 1045648
+MD5sum: 01ec5ff3c2c6c578d85f5f4e3ca8a110
+SHA1: 5cd0a986fe3b337390a7d4a64f13ca35816e2ba2
+SHA256: 8a8a1db41d63a065c2be1c5e89d4f01cdcef03ef03a34a39b3e2afc7905f15b2
+SHA512: 0ffc26faf6fc251348ce8f483ed692d5ae046f3daf54403cace9bd923c553239f03ae3f4f8f76c596a945190632a10b343b1293e3240141ca7eecdd531cd844f
 Description: Astra OS Cooler
  Cooler looks after a liquid cooler that has a screen (NZXT Kraken): it
  chooses the face shown on the cooler's screen, sets how fast the pump and
@@ -231,19 +232,19 @@ Description: Astra OS Cooler
 
 Package: astra-desktop-view
 Architecture: amd64
-Version: 0.1.29
+Version: 0.1.30
 Priority: optional
 Section: x11
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 2093
 Depends: kio6, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), astra-ui (>= 0.1.44), plasma-workspace (>= 4:6.3), qml6-module-qtquick, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-svg-plugins, plasma-widgets-addons
 Recommends: astra-files, astra-settings, astra-terminal, kio-extras
-Filename: pool/main/astra-desktop-view_0.1.29_amd64.deb
-Size: 426336
-MD5sum: 2274bb3ab9e1875bb6427d4f86aacc41
-SHA1: 7253439e77a6a01354b066d82db45b3baa584c95
-SHA256: 07c86851ca495dbaad54bf858a74101f92a081179f265cb009e38ec0dc7c531c
-SHA512: f79137a9e4481dc3ef6cb9c58ed00578b4a404370ce6da4b97f9cc85d995d8cd269b65793f7b4e1ada7e515360118a1d3c161ab4dc39a48f9708e70c4610f009
+Filename: pool/main/astra-desktop-view_0.1.30_amd64.deb
+Size: 426488
+MD5sum: 452127fa99aac28da2da7f5eb5a00480
+SHA1: f6d8d02d699c832d7169d0526d9a1baff22d5ec0
+SHA256: 0f7823db778687875b2073b90b5f59a140c2427d39d90d06213c4b3284886285
+SHA512: 9749e30065ec09d976515d36d7649ba097bde08c52f31ba49b9836d1946757af2484feba7bbe2a9529f35e79a1fa5a3ccaefd9e689610d029159f196d1609d3d
 Description: Astra OS desktop icons and right-click menu
  The Astra OS desktop: This computer, the Home folder, the Recycle Bin and
  everything in the Desktop folder as icons down the left of the screen,
@@ -268,11 +269,11 @@ Depends: astra-base, astra-branding, astra-shell, astra-ui, astra-desktop-view, 
 Recommends: astra-island, astra-edgewidgets, astra-winmode, maliit-keyboard, orca, speech-dispatcher-espeak-ng, astra-mail, astra-write, astra-tables, astra-slides, astra-remote, astra-pdf, astra-capture, astra-notes, astra-music, astra-videos, astra-archive, astra-voice, astra-backup, astra-terminal, dolphin, gwenview, kcalc, partitionmanager, ffmpegthumbs, kwalletmanager, kde-config-flatpak, flatpak, brave-browser, keepassxc, print-manager, cups, system-config-printer-udev
 Conflicts: desktop-base, konqueror, kup-backup, lxqt-notificationd, sddm-theme-debian-breeze, xwaylandvideobridge
 Filename: pool/main/astra-desktop_0.1.64_all.deb
-Size: 42088
-MD5sum: 99e90017691e0b18c4eb6701bb1ab4c8
-SHA1: 0f1dcbeae2ed34cb0abf723378b70cfe1033efc5
-SHA256: f42222b0397546c52a3bc8ca555f40a8f3f123cda59c94d9436171a6b5f23d0c
-SHA512: 2bb61ebfddc673661040b16413572241a88921e71d60a66cfdfe220410d398b55a146e50e07cc6ae5c7f76127f6f356889c5d23fc0353982ad2d120e6d773bdf
+Size: 42120
+MD5sum: 9e77f42c79f16d9c8c918b064f3b4ef6
+SHA1: 91fbe8a2b4ddabe066b622df845dbb8da0935e59
+SHA256: 5aab62b00ca5d3056e572e22906509b1caab7f0b4d3505b4b08e37c32b4d00d7
+SHA512: 05919682e26fc9a6378e936ea0514f25a4c5871607d4da303a5b366d29bb73df5654ee470f1b184c3291ea6e33f32472261537b66b1c6d70bf6c93525e6b86ba
 Description: Astra OS desktop
  KDE Plasma 6 on Wayland with the Astra OS default application set: file
  manager, terminal, document and image viewers, the Astra OS Store with Flathub,
@@ -307,19 +308,19 @@ Description: Astra OS widgets along the screen edges
 
 Package: astra-files
 Architecture: amd64
-Version: 0.1.49
+Version: 0.1.52
 Priority: optional
 Section: utils
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 6537
+Installed-Size: 6562
 Depends: kio6, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6kiocore6 (>= 6.6.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libseccomp2 (>= 1.0.1), libstdc++6 (>= 14), bubblewrap, dosfstools, e2fsprogs, exfatprogs, fonts-jetbrains-mono, kio-admin, libimage-exiftool-perl, ntfs-3g, python3, python3-mutagen, qml6-module-qtcore, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-pdf, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qt6-image-formats-plugins, qt6-svg-plugins, qpdf, udisks2, astra-ui (>= 0.1.46)
 Recommends: astra-recovery (>= 0.1.18), astra-backup (>= 0.1.15), kio-extras, xdg-utils, astra-branding
-Filename: pool/main/astra-files_0.1.49_amd64.deb
-Size: 1302340
-MD5sum: 9ff0e6e376bb99578bd5065e1bf13558
-SHA1: 8a286b335187dbb1781f721efcdd9149aa73b64c
-SHA256: 90c224a7ba4dae49adceba1c55d7a1350ac57188ef2f0bb96ea4900c392101f1
-SHA512: 730ff9183c8d0c34484facb74dcdc40f74a3d8704bf1b5357d5c8be4e221e96b62d893e1675c9ca9aceec55bdfd77d148e48e90fd2803b3c731321b69805f900
+Filename: pool/main/astra-files_0.1.52_amd64.deb
+Size: 1309084
+MD5sum: d483dc226f6f703ad852dd480793c208
+SHA1: 678dd38925c5c1fbd4f1ffa4f1fb86006f397187
+SHA256: 3f6d1401f700ac5d3b9f697cade809af7f3ae91c00cab59ec948902786fbb630
+SHA512: 890c52809d2688127ace1f711edbc2e62301af9ccf435a1793d3fd6b96c27d604ac4fc7dd2c5743bc606f764edf803edcbab4edb0a524fdd6c6fc31812b127ab
 Description: Astra OS Files, the file manager
  Files is the Astra OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command
@@ -356,20 +357,20 @@ Description: Fluent icon theme, yellow, for Astra OS
 
 Package: astra-fonts
 Architecture: all
-Version: 0.1.223
+Version: 0.1.228
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: astra-branding
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 300
+Installed-Size: 303
 Depends: fontconfig
-Filename: pool/main/astra-fonts_0.1.223_all.deb
-Size: 119720
-MD5sum: 0f0893014db12b23c1a594222645649b
-SHA1: 8a29bd5a59daeca67c01d0239e1bad16497f9222
-SHA256: c90c042a03d207bae43e3b32ed42c9d77e590f2cc2c32cb3d613a23fe1828d76
-SHA512: 11770062492723fc2d5d07c1d04bbf7e41cf5d753360f3dcd1454254a4c95338257e0843b0c6cc434fc1b7e43b938f9cc7d5fe7f2fd2cbd745355a09d8443318
+Filename: pool/main/astra-fonts_0.1.228_all.deb
+Size: 121828
+MD5sum: abed766cc8f243409b4533087f5e0509
+SHA1: f4c13e37e51a2f6637239ef9eb86684ecf95c4ce
+SHA256: b815935378e92982b9137a13c718e31581842877bee04fc94dda0c11501c211d
+SHA512: 61f0d0796507aa1d69e4af8a5e2203aec84ca40c9f520a0336f212c8c7a1dadc995f1ef72538272df2f53825defcd7fd1848a6b59f1283a2a3d61cd7575a5d20
 Description: Albert Sans, the Astra OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
  Font Licence. Debian does not package them; every Astra OS app, the
@@ -386,11 +387,11 @@ Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6d
 Breaks: astra-branding (<< 0.1.128), astra-settings (<< 0.1.115)
 Replaces: astra-branding (<< 0.1.128), astra-settings (<< 0.1.115)
 Filename: pool/main/astra-helpers_0.1.2_amd64.deb
-Size: 243232
-MD5sum: e3a6d01a988169f8bb955f37e3c22a69
-SHA1: 948d80a8e24a30d3fe863af83073fb25ac3a6324
-SHA256: f7ac59f83dfa00ad62f07d35a9f02335991b3bdc3479dc3fc77df473265a541d
-SHA512: 5442fe8c7b524f73d30bffc1b9b5687637c43cae5221b5cd28ae30f9bcf67434d96d5d226648b73b0cd39f3da74970068007ba974e8ff505f7cf4c68165c0242
+Size: 244536
+MD5sum: aa942da42d3932191aa608de4daaaf38
+SHA1: 41caa136aec2c5c002a0697c82173840a0fdbcf4
+SHA256: 65327c5b7bac3342dad72a6f7c1c8474c45ce2e97f45297f47da7b948607dcb2
+SHA512: 1e3efd14c307e8d71527e2b6c73d0d3e6d6a0adabc6bcf718021330fc7e23e033aae731eaf55edbeeedac2dcde51d645848a69bd1ef91db9b0b7cbd9620cce62
 Description: Astra OS background helpers
  The small programs behind Advanced protection's USB lock and session
  options, finishing lid and power button shutdowns, the camera and
@@ -399,18 +400,18 @@ Description: Astra OS background helpers
 
 Package: astra-installer
 Architecture: amd64
-Version: 0.1.20
+Version: 0.1.23
 Priority: optional
 Section: admin
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 612
+Installed-Size: 618
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), calamares (>= 3.3.14-1+wildos1), cryptsetup, dosfstools, efibootmgr, ntfs-3g, os-prober, python3, rsync, util-linux, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-window, astra-fonts, astra-branding, astra-ui (>= 0.1.12)
-Filename: pool/main/astra-installer_0.1.20_amd64.deb
-Size: 194092
-MD5sum: 98ec461dc48ca750904da30af5976428
-SHA1: 55d249e88a04e2b91fdad978887fd3a1a3e2c8d9
-SHA256: 37cfd20d9f2cda9ac2629903eb88d258e66aaa03591b5e5a320f2cfa764b2b5b
-SHA512: ca3387da5a7d25ba7e0ff48d9796cda1fa85581bab89f97ba5061f33c98c96d4af6f684e4d792e39f0b3587f21de34fa8b766c1a8040287e3d4835a46b7dc0cb
+Filename: pool/main/astra-installer_0.1.23_amd64.deb
+Size: 195440
+MD5sum: 9602361b0d73ae2c81d669de16a99154
+SHA1: 93b127e1d90dbdf11ac759c62899fa06b5ea3948
+SHA256: 8a90e38f378f4a045d70df0f0fb21e95d79f809a37af084911417b38894afbaa
+SHA512: e04c52ade471c0cc25019dba598a1008298aa545c8680bb6d6954ffd9b412f4cd70457694599493cbca804c65fc5485c135a14d9dbe681d3ebe976f0201b443b
 Description: Astra OS installer
  Calamares configuration, branding and helper scripts that install Astra OS
  from the live session to disk, with full disk encryption and a recovery
@@ -429,10 +430,10 @@ Installed-Size: 565
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 5), dbus-daemon | dbus, systemd, coreutils
 Filename: pool/main/astra-installs_0.1.0_amd64.deb
 Size: 162468
-MD5sum: b7bb6cf4dfc354f87e2ceca54789a781
-SHA1: 784fe190543ae7d67493054cefd88a9eeac77a25
-SHA256: 4dc72c428bd1aa679856698c75781024f029aa97d5981eb0bd2174a95c3d7d54
-SHA512: 0d27487a7320f9a7d2d52ee6760e4cb02dd133b56dc323910aa085ff0dd09b99c67e1744242873ac6e260d95c2995edc28006d0f4dad6bd70a366afb1253be82
+MD5sum: 0f072af90348e1d0352f97d6549f95a7
+SHA1: 71662a80ce238aa7aa2620fd2a6b2aa9f0aabcc9
+SHA256: acdfa953c654d855a91e2e33102dd436f47950753796bc9e2a778fcbf2468c9d
+SHA512: ca927b064c26c24442b8a6e72e1701675723de70746a00fe52f644f47ca89ef7067ac37ef13b68293b2eddd72b0170336c66d7bd84893dfcda961e362a060990
 Description: Install progress for Astra OS
  A small root service that sees every install on the PC and tells the
  desktop how far it has got: PackageKit (the Store and Settings), apt and
@@ -444,23 +445,23 @@ Description: Install progress for Astra OS
 
 Package: astra-island
 Architecture: amd64
-Version: 1.0.9
+Version: 1.0.12
 Priority: optional
 Section: x11
 Maintainer: Ranveer <dev@astraos.local>
-Installed-Size: 603
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-window
-Filename: pool/main/astra-island_1.0.9_amd64.deb
-Size: 141916
-MD5sum: ad01f1476abe16547468f8b2b5f901bc
-SHA1: 6c544a656c2a2e92904430eb805cbcc32b44a1b8
-SHA256: 06aa2dd78c119a770c94216fe192b5235d005cb61ff38dc041aa5ff9f6eb5db6
-SHA512: 94c9501c9ff6836a4bdab2b553f6a8bdb15520fec5b61b7af3a9de85674c6020b8b4f36004a411b79bab3c72d9ad683723ad9156a0f98159fdf654df5d9dc78d
+Installed-Size: 661
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), kwin-wayland, layer-shell-qt, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-window
+Filename: pool/main/astra-island_1.0.12_amd64.deb
+Size: 158604
+MD5sum: b9da2206c91256fac5fbeafbde6b3e32
+SHA1: e0b6e3d4b7f415cb90674eeec37d64b6ef7089eb
+SHA256: 85b8568e196c1e10d6e4dd2f18e58e59cb0dca2b1daae415c926f380414e5ca4
+SHA512: 87aebdd9db5cda6aea8d89225a330974dfd28ba1f4db27dc0b15398d0159a414fc2dc6acc0064dc776715d4e55747a4f9cb9c6d09c726d4f8f8dde2d9b93d9a2
 Description: Astra OS Top Notch Dynamic Island for KDE Plasma 6 Wayland
- A top-notch Dynamic Island combining Ripple and BrimDeck features: Notch,
- Capsule and Indicator styles, wallpaper-adaptive dark glass, MPRIS2 media
- controls, live CPU/RAM/Network monitor, tasks, clipboard & file shelf, and
- AI Quick Ask, configured directly inside Astra OS Settings.
+ A top-notch Dynamic Island with Notch, Capsule and Indicator styles,
+ solid wallpaper-tinted obsidian finish, MPRIS2 media controls, live
+ CPU/RAM/Network monitor, tasks, clipboard & file tray, and Spotlight
+ launcher, configured directly inside Astra OS Settings.
 
 Package: astra-launch
 Architecture: amd64
@@ -493,10 +494,10 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libq
 Suggests: openrgb (>= 1.0)
 Filename: pool/main/astra-lighting_0.2.0_amd64.deb
 Size: 101468
-MD5sum: bbdac89277d41fe96939d34f3a13f13c
-SHA1: 32067b0c28b0bbe0a000e11dbb3680116a55adc2
-SHA256: 6933149955035113cdb1f7d37d3426669919d08535d0af8166aab65a4696dcf2
-SHA512: 6c2f64ebbd647bb445687477b88f4b73eb8bb058bd956a0b98a1cfd7835282b8e64e4999acaef36c2476a70f05a25b9e9c778f5d6885d06d0f46cc3cbc9ff6ff
+MD5sum: 4b1a5b54c5cb0fee41ee6216d338858b
+SHA1: 30d9d3ca496f1c4bc99a5e21a62e05694a1f9614
+SHA256: 9decae084d5117480aa97ee8e4699494fae39ab43ccfa4659603673e3ce10bd2
+SHA512: 6b267e3c3d4ed1aee9cb36b066673a204a2112e5f4725010c664d9fc137258527aa1f1b4eec517bb29a0974f90952e1489e1b50c704b6d49bcf0b8ba028be886
 Description: Astra OS lighting
  Sets RGB keyboards, mice and other USB lighting to the colour and effect
  of the taskbar underglow, through OpenRGB, when Settings has it turned on.
@@ -524,11 +525,11 @@ Installed-Size: 2600
 Depends: kio6, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6coreaddons6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libopus0 (>= 1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), syncthing
 Recommends: pipewire-bin
 Filename: pool/main/astra-link_0.1.5_amd64.deb
-Size: 510976
-MD5sum: ce9726f4d47c64d8bd3698c288d34d0a
-SHA1: 70bc6386ec6a0cab3c8d15cf5d80eea5af66db8a
-SHA256: 3c5ca2fe406689a68e977b3b9a45dbdb46fecfceb1000e4174b1df54d7ad36e9
-SHA512: 33f6827075050777d39cb9ddb669440601f7cb07bbd606f13a2332ff2402b8fe6e1b668eeff007ddd6dde829a8278e3db8161a980dd3dc875ff397ded0cb579e
+Size: 510940
+MD5sum: 696b9e0451c3ed06131f50de709b6ba8
+SHA1: 2f3370193ebad2d4a4987f1b2fca0a1300bce339
+SHA256: 7cf56eae3342fc5efc5e3a1221e171b4223d6898ef1f30692d8236b3f4a508a6
+SHA512: c4d1d4118b084ccb09e45ba052651a04f220284cda33e7a839b15527507b04235414106d465a02ce05b279e7c28e22b0637138c2a9b024a8d74754fa4e41878f
 Description: Astra OS linked devices
  The service that links a Astra OS PC with a phone running Astra OS Mobile,
  or with another Astra OS PC, straight between the two with no server or
@@ -669,18 +670,18 @@ Description: Astra OS Write, Tables and Slides, the parts all three share
 
 Package: astra-overlays
 Architecture: amd64
-Version: 0.1.20
+Version: 0.1.21
 Priority: optional
 Section: x11
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 879
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.7.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), astra-session (>= 0.1.0), astra-ui, astra-shell, kwin-wayland, layer-shell-qt, plasma-workspace (>= 4:6.3), plasma-workspace (<< 4:6.4), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, fonts-noto-color-emoji
-Filename: pool/main/astra-overlays_0.1.20_amd64.deb
-Size: 209064
-MD5sum: 20379fec03be8f71aff7cd64d7fd8ce1
-SHA1: 873ea45122f40a732bd14ef82c1940d2b25102c8
-SHA256: 14f977ce055732b504bd0d0bf809bb7920f4381448f7c45543d7f71d4e55fc8d
-SHA512: 6f86b8b2ff17e1fe176c988e2f4df330d5e5a9063d5c2a80539d3b802dff1f8332285e6c5cb18bdaf348f7c01a48d0338919f4dd78a3093d61b50ee2c04438a5
+Filename: pool/main/astra-overlays_0.1.21_amd64.deb
+Size: 209140
+MD5sum: c47f0c81a6a0c8683e270c6d00382d5e
+SHA1: 6247dbb4f39cdae55999fff2ca019ebca9d82eff
+SHA256: 786e24881c2cb8691477e605b67c94bfb0b4e85e8bdd049aabe35eb32950d1be
+SHA512: bb2d03db361b88792f115c0d0e8c644028adddc7719f9e613050c623c45048ab3808d58e47c684141e37ec1a9a569a675a4a04caf1903d730039b084ff9a5509
 Description: Astra OS pop-ups: clipboard history and emoji
  The overlays Windows people reach for by shortcut:
  .
@@ -772,11 +773,11 @@ Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 458
 Depends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 4.2), python3, power-profiles-daemon, ntfs-3g, util-linux, policykit-1 | polkitd
 Filename: pool/main/astra-proton_0.1.7_amd64.deb
-Size: 176336
-MD5sum: 8bd81cec587dfd496ecfa2a63267f87a
-SHA1: ad342f2a7ce3bdd0edde7537de1a8da3bec7ffc0
-SHA256: b9736cc22748afca0813b36d26078e2507f679f509081b4e1c1666c8665a7d8d
-SHA512: 077ee2501df56d5f0c3856a85d8bb05e0e7d6f4e0f24d762a4cfcf528c353e7cb56859bde5c4bf4f3888631fdebee848919bbf646aa51eca1b0aa9a282d65328
+Size: 176232
+MD5sum: 23a189655c554c7082521fceaac16ac4
+SHA1: 605560fb237d1261c370dd4e4beaeb4c63c06b74
+SHA256: 4c265a982a3240884dfc68499df7a31d834c75a16f61938e2ea983f4a456fc19
+SHA512: ef2d38d883ba927bef2ed77b85288b5b7435560b40759cf79652c4af2a520d5a1fd89278484fe5b01e68a37a0bc4c414ed40de2b816cce60e2caa4886bbaeac6
 Description: Astra OS Proton: Windows games in Steam, set up the way they run on Windows
  A Steam compatibility tool built on GE-Proton, downloaded at a pinned and
  checked version when it is first turned on in Settings > Gaming. Before
@@ -840,18 +841,18 @@ Description: Astra OS restore points and start-up recovery
 
 Package: astra-remote
 Architecture: amd64
-Version: 0.1.21
+Version: 0.1.22
 Priority: optional
 Section: net
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 5176
 Depends: libc6 (>= 2.34), libfreerdp-client3-3 (>= 3.32), libfreerdp3-3 (>= 3.32), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.0.0), astra-ui (>= 0.1.46), openssh-client, qtermwidget-data, qt6-wayland, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript, fonts-jetbrains-mono
-Filename: pool/main/astra-remote_0.1.21_amd64.deb
-Size: 998248
-MD5sum: 638e4e637d9f5c68783d57c0b1cdca09
-SHA1: cd5c6302c071accef7d6e2f379c4b393948497ef
-SHA256: 07867ee250fb950f6d6ff453d1b159aa18363920e32aef97a0a213f26a93424b
-SHA512: 8e0960b7d0540d3280c1db4df9ee08e1cf6c64c79041aad276202750a198595fac56e84bd46ca1a71d63f140fd3d4232c38531799a0951734291d027c7f5d1d0
+Filename: pool/main/astra-remote_0.1.22_amd64.deb
+Size: 998612
+MD5sum: 35ac3e0948042d9e7a196fa546907300
+SHA1: 7105820c23dfc410ae6c1b3fbd35cf880cff330c
+SHA256: d59f1c68585b397ca497baf43b8743610a8e1f1d8064d5ee816bc655cbe71fa0
+SHA512: 2e09ae56ea6aa5b4cb9e8932308d4e7a15631ddd730cdef8d2fab4982790fc66730faf24cca08b0c063f9ab956fa2f7985efa0d523ddef659ba76ff8f5e046e7
 Description: Astra OS Remote
  Remote connects to other computers: Windows PCs and servers with Remote
  Desktop, and servers over SSH. Desktops are drawn by the same engine as
@@ -898,15 +899,15 @@ Priority: optional
 Section: misc
 Source: astra-winmode
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 186
+Installed-Size: 187
 Depends: python3, python3-gi, gir1.2-glib-2.0
 Recommends: osslsigncode, ca-certificates, flatpak
 Filename: pool/main/astra-run_0.3.54_all.deb
-Size: 41856
-MD5sum: e345e700af9504a1280d69486660da48
-SHA1: a1e35fce8cc6b00b915fe5c133268b07acd14478
-SHA256: f9e9bd6c3578628876f3d4e476dc5fcc8c8e8342c83e3a4c293f48a5a17fc17d
-SHA512: 10c2198e282475c9322a758bfc97810615d483bb00290b5771d6af362121dd2542fadfcf31e98efc58f317f472e0defc8db9c257e8cad879cd3caad3dcdf0957
+Size: 42000
+MD5sum: e91010bc34ad918a217f3124f4d4ffcb
+SHA1: 3a26a9e4fe9c5dfafc37060652b98a526fb09330
+SHA256: 1ae9f31091ffcdcc933ef5b78324735afaf513b8bc903b25bcc1818af1f08ff6
+SHA512: ea0617bad52f2f8b911e82e4c8e1bf7e11a7d91e78d7b7bca60c85dc545c9fb4e0efaeb95c5d21c023fbf9fc7b5060c4c54c732820fc91e7191720de26da8d95
 Description: Astra OS handler for Windows programs
  Decides where a Windows program or installer runs: as its Astra OS
  version, inside Astra's headless Bottles wrapper (astra-winapp), in
@@ -922,11 +923,11 @@ Maintainer: Astra OS Developers <info.veerr@gmail.com>
 Installed-Size: 68
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), init-system-helpers (>= 1.52), qml6-module-qtquick
 Filename: pool/main/astra-session_0.1.0_amd64.deb
-Size: 16164
-MD5sum: 6873501a4785024fca0a0db004d9cf8f
-SHA1: 4b5742dd61944b23832b65bedbc631ba94118db8
-SHA256: aba666fe11c68d350fc80e38a27346f3e97064bc7817fb82d80691c7dd857cc3
-SHA512: a056120ec05632162c1f5ca1f760bbdb28ce5a0c2ebe403876c310678c6bdb933bc2f75344f8bd9bd11841c038791a4b1768d12d19c74c2d23fb20576a534d99
+Size: 16188
+MD5sum: b62f8781b190f634b474ccaf95f8f150
+SHA1: 28e33a5cc769b898ace6281dcd8e5753ee87d8c3
+SHA256: b47660c742d3b94226cd577adf03b07c7df57e960936fa04d081c66b0a35749f
+SHA512: c6066f22d2f46e40eab54219a53ec226087ae35a395af069bf08df8c729c323bc274290d49208c7fced19bb943057427d8d3b20a61f0940b58e664b0179e4cf6
 Description: Astra OS helpers in one process
  Runs Astra OS's resident helpers, such as clipboard history and the
  widgets along the screen edges, as parts of one program, so the memory
@@ -934,20 +935,20 @@ Description: Astra OS helpers in one process
 
 Package: astra-settings
 Architecture: amd64
-Version: 0.1.225
+Version: 0.1.229
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 49578
-Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.6.0), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), astra-helpers (>= 0.1.0), pamu2fcfg, astra-base (>= 0.1.10), astra-overlays (>= 0.1.3), astra-speech (>= 0.1.2), astra-fluent-icons (>= 0.1.3), astra-proton (>= 0.1.0), astra-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, astra-branding, astra-ui (>= 0.1.50), astra-shell (>= 0.1.74), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
+Installed-Size: 49599
+Depends: libc6 (>= 2.38), libcups2t64 (>= 2.0.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6archive6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libkf6networkmanagerqt6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libpolkit-qt6-1-1 (>= 0.200.0), libpwquality1 (>= 1.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 11), libudev1 (>= 196), init-system-helpers (>= 1.52), astra-helpers (>= 0.1.0), pamu2fcfg, astra-base (>= 0.1.10), astra-overlays (>= 0.1.3), astra-speech (>= 0.1.2), astra-fluent-icons (>= 0.1.3), astra-proton (>= 0.1.0), astra-desktop (>= 0.1.51), mokutil, nftables, iproute2, python3, python3-gi, gir1.2-flatpak-1.0, network-manager, network-manager-openvpn, systemd-resolved, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtqml-workerscript, qml6-module-qtcore, qml6-module-org-kde-kirigami, qml6-module-org-kde-kcmutils, qml6-module-org-kde-desktop, qml6-module-org-kde-bluezqt, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-kitemmodels, plasma-nm, plasma-pa, plasma-workspace, plasma-desktop, astra-branding, astra-ui (>= 0.1.50), astra-shell (>= 0.1.74), kio6, packagekit, pkexec, unattended-upgrades, cups-client, xkb-data, locales, accountsservice, passwd, fontconfig, sonnet6-plugins, hunspell-en-gb | hunspell-dictionary, pipewire-bin, libpipewire-0.3-modules, libglib2.0-bin, cracklib-runtime
 Recommends: steam-devices, systemsettings, bolt, flatpak, cups, cups-filters, system-config-printer-udev, curl, libnotify-bin, xdg-desktop-portal, baloo6, kactivitymanagerd
-Filename: pool/main/astra-settings_0.1.225_amd64.deb
-Size: 7133600
-MD5sum: 56fa5dc555ae8b4d8eff9cb0b02561a3
-SHA1: ae4bae8d53f51f47b135e9ccca990d32de8d0bc3
-SHA256: 6c9cc16033b27c0e78cfdfb35626b5efbaed4276f0f0ab6cface48d5af6ec71b
-SHA512: a42b2fe67893f8d3df33498d65d8ce22d640f0b4e82cd7b1ab3675d3c6b50c82285bbb6109016f211584ce0494894d71dccce9ab7bbead50d336bd0d084bde44
+Filename: pool/main/astra-settings_0.1.229_amd64.deb
+Size: 7142564
+MD5sum: 387fcd3cc89a93c44cc930f7dd25d6e8
+SHA1: f5598f1c268d7e8ddae458ed9191dfb98a5b9939
+SHA256: fe775825bb68ec196ded77bdf59dbbf60d3cc78bd2eda56876087f021f9cb029
+SHA512: bff26b5bac75ca3df989662f4315d6a189193a10538b1c80cdf48d4cf0c15fca4aa07f1f4c498c291a112feda2c5e23a68db6da0e4d158c4e5398764c0c7f0d3
 Description: Astra OS Settings
  The Settings app of Astra OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
@@ -1006,18 +1007,18 @@ Description: Astra OS first boot setup
 
 Package: astra-shell
 Architecture: amd64
-Version: 0.1.107
+Version: 0.1.112
 Priority: optional
 Section: x11
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 3812
+Installed-Size: 3849
 Depends: libc6 (>= 2.38), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.0), libinput10 (>= 1.28.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6screendpms8 (>= 4:6.1.0), libkf6windowsystem6 (>= 6.0.0), libkwin6 (= 4:6.3.6-1+deb13u1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 11), plasma-workspace (>= 4:6.3), plasma-workspace (<< 4:6.4), kwin-data (>= 4:6.3), kwin-data (<< 4:6.4), qml6-module-qt5compat-graphicaleffects, qml6-module-qt-labs-folderlistmodel, qml6-module-qtqml-models, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, astra-ui (>= 0.1.42), astra-system-dialogs (>= 0.1.28)
-Filename: pool/main/astra-shell_0.1.107_amd64.deb
-Size: 822676
-MD5sum: 5e566144022fdf0e02f1be1a350b6aa6
-SHA1: 64b953dfcf03d229687722fc030c51e800234050
-SHA256: 5f85962142e1b8ee532fc19b9d92c3f4c1a2b850b05f3c03d696ac5cb06ce52c
-SHA512: bd4333d6ae377180b2c1a2b0c05430b398d1f87a672717dd9561f5a8ca025474e1174443091ccf2126cc136c5463c250aa39473c4310d4bcede5b93a8214c316
+Filename: pool/main/astra-shell_0.1.112_amd64.deb
+Size: 833304
+MD5sum: d4840266907910cf7230bd7309cae258
+SHA1: cba1c82db3c3c3f83bfe4663b8782c0ff6c694bc
+SHA256: b7c45e3dd21cd07fb4bf5e0bad50fcf8a754a8f5e3e23b5226fd78e92f775aba
+SHA512: aa6c32e7040fb9e8d46c55462e0f6fe888f347d63c1ac6bc861dfdef22b2a87a0bdda8535d25f447188fdb32e5ca6afd0507cab2d68a65290366f6b2734bbc8d
 Description: Astra OS changes to Plasma and KWin
  Patched copies of a few Plasma and KWin files, where the Astra OS design
  cannot be reached by configuration:
@@ -1133,21 +1134,21 @@ Description: Astra OS start-up manager
 
 Package: astra-store
 Architecture: amd64
-Version: 0.1.34
+Version: 0.1.35
 Priority: optional
 Protected: yes
 Section: admin
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 5523
+Installed-Size: 5520
 Depends: libappstreamqt3 (>= 1.0.5), libc6 (>= 2.34), libflatpak0 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.40.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libpackagekitqt6-1 (>= 1.1.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 14), init-system-helpers (>= 1.52), qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, astra-ui (>= 0.1.46), packagekit, appstream, flatpak, polkitd
 Recommends: astra-settings, plasma-integration
 Replaces: ganger (<< 0.16.0~beta.2+r1)
-Filename: pool/main/astra-store_0.1.34_amd64.deb
-Size: 1781508
-MD5sum: bdf89f3c8576e2eb46f166bf343fc666
-SHA1: e6af83dfe0561f1af79bec6a59855d290feba69f
-SHA256: 5eea09b4b0a673dcf5d6cc05da37122963c1dad7d489f1199ffed3705366e1bc
-SHA512: 3944b62460521eb214359ec3f293d016996d375d744045872bf8ade04d07be8ceeac088e712427a98ed51d70c2827affa75618f38c3d339fd82505ca10bc5c91
+Filename: pool/main/astra-store_0.1.35_amd64.deb
+Size: 1780516
+MD5sum: 312a20c0352e1a24f25db2d1b39945a7
+SHA1: b044ee7101f2ad1378637436942bf5ab49a4dace
+SHA256: 20af3f6c4260fd81361dd4b1cc89ea51dc3126eb010b3aa96df25737546801b9
+SHA512: 67d32681d02bb4b42e25349cd7a8c195caeff207b7215cdd3a9903f7ff4134281bade5d6fa2b42ec499e291867b3e5f8d308a37369f6cd4f74060f357acd2be1
 Description: Astra OS Store
  The app store of Astra OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
@@ -1168,11 +1169,11 @@ Installed-Size: 5254
 Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.1.0), libpam0g (>= 1.1.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), libudev1 (>= 183), init-system-helpers (>= 1.52), astra-ui (>= 0.1.46), fonts-cascadia-code, polkitd, kwin-common, dpkg, apt, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtqml, qml6-module-qtqml-models
 Recommends: kde-cli-tools, powerdevil, power-profiles-daemon, upower
 Filename: pool/main/astra-system-dialogs_0.1.44_amd64.deb
-Size: 1010100
-MD5sum: 98b144cfe23fc4ba4031a0e543c59ed8
-SHA1: fc54e1ef1c37d978e4bba9b5626f56643825f3e2
-SHA256: 09fd59d73d50f08cecd663a2cfd4d744bd7ca6f12f2441d9a408c7d2e2abe9a7
-SHA512: d2945bb72b21740fe2e2444e43d1ffa04ef656b3df94b30ea59a7ece380bfe70d8ae90f5ef435a51680a1ba01a582c85a9b0a60b7800ced92adc2dc823036c59
+Size: 1010264
+MD5sum: c1a0a53cd2fbd8105b44ecb55b3ea5e5
+SHA1: f19a0b093e287337747086d88aba5dfde09cd96a
+SHA256: 23120d37ea442f1406fe93ebcf4a3ba6e422189acdf6f9b1ff21c546c03bc590
+SHA512: ff664f6e27c80585a91a9ab1b79ddf31e93979084a2445437b3ce7d90828f862cb509070d663c4b7639b470dc671c744e2f0b83fb4198974a3fb09f1ec6f2e4f
 Description: Astra OS system dialogs
  The prompts the system itself puts up, drawn to the Astra OS design:
  .
@@ -1242,20 +1243,20 @@ Description: Astra OS Task Manager
 
 Package: astra-terminal
 Architecture: amd64
-Version: 0.1.13
+Version: 0.1.15
 Priority: optional
 Section: x11
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 1500
+Installed-Size: 1504
 Provides: x-terminal-emulator
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 5), qtermwidget-data, astra-ui (>= 0.1.28), qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, fonts-cascadia-code
 Recommends: fonts-jetbrains-mono, astra-branding
-Filename: pool/main/astra-terminal_0.1.13_amd64.deb
-Size: 312472
-MD5sum: 06aa38c647c21f7719f5ddccdabcbfe0
-SHA1: 53716609ed5c071e689531b29df48b99c3278bd6
-SHA256: 6a4fd90f0e0b03b8aa19554f8ef14a22c08bfabb5e90866adc8c0b326e21b2b0
-SHA512: e8e004225687e6c744f7336b6697ed66b6cef6b7c398cdf09ccb3db7b4b709cf4370640da645af7094f9d44f2b4672268409b81a9281a920ad34e45fc8216c1c
+Filename: pool/main/astra-terminal_0.1.15_amd64.deb
+Size: 312784
+MD5sum: 9f8f7fc55b455a8c64e5fba4489eb693
+SHA1: 23c4c1f88c3d51321ce0376d6274ea6a533e529c
+SHA256: 3ed8b28e0475628beecf952800b0b30d21ebe17dbad062ea389b70451eacf581
+SHA512: 85fbf671ee69da81c7c089b5a1df615744ab9739e91770602a57e10bae7bddf0ed40fcd4bea3b80e511477c1eb7935b3dfa5f04e1e386f74796bf126a70ba12d
 Description: Astra OS Terminal
  Terminal is the Astra OS command line app, laid out like Windows
  Terminal: tabs in the title bar with a menu of profiles beside them,
@@ -1266,18 +1267,18 @@ Description: Astra OS Terminal
 
 Package: astra-ui
 Architecture: amd64
-Version: 0.1.62
+Version: 0.1.66
 Priority: optional
 Section: libs
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 5139
+Installed-Size: 5284
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, qml6-module-qtquick-window, astra-fonts
-Filename: pool/main/astra-ui_0.1.62_amd64.deb
-Size: 804712
-MD5sum: 842d6570760fd2293ca67c2601bd07d6
-SHA1: 788e8455c25e72fe2417086b2388466e924c2a92
-SHA256: aecd83e3087384378c24350a5a1b1144b2dd5959a2eae04c936b16b246c720ee
-SHA512: 1b79917d1b6f81d927e835e8df243551085c25eb32cfdcacf84719254afc7016761e376970d92220f81a3025bb60c228c9dbfc68884741712d6bc49d5e77e118
+Filename: pool/main/astra-ui_0.1.66_amd64.deb
+Size: 822476
+MD5sum: f8003054b92e3947437537d8800654ae
+SHA1: 02423ecf0a7de9ce1356ecfc4687e208b45d8179
+SHA256: d2b9c3c9abf978ab197126ebc59e07d044b2f6b9d4ac5da7e476e6bd1f0ec117
+SHA512: 3081a76ddf624b51ad716e2468279f3ab9b61f8b62ef96cda4ea0100444435e7864b4ef1850b739450b6900e3c5630bfad663dcda2b751133905818fc05b0f4f
 Description: Astra OS controls, the shared QML module Astra.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
  title bars, rows, cards, dialogs and icons every Astra OS app, panel
@@ -1385,15 +1386,15 @@ Version: 0.3.54
 Priority: optional
 Section: misc
 Maintainer: Astra OS Developers <info.veerr@gmail.com>
-Installed-Size: 4411
+Installed-Size: 4416
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), astra-ui (>= 0.1.46), qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qt6-svg-plugins, astra-run (= 0.3.54), python3, python3-gi, gir1.2-glib-2.0, python3-xlib, python3-pil, libsm6, libice6, dbus, polkitd, nftables
 Recommends: libhivex-bin, libwin-hivex-perl, libsecret-tools, kdialog, libnotify-bin, astra-winmode-runtime
 Filename: pool/main/astra-winmode_0.3.54_amd64.deb
-Size: 738256
-MD5sum: 618c4f4cdc6a27cfa3b550dd2e110cc6
-SHA1: 4d60d8b4974c1848a089f57d1f52eac1e678d89b
-SHA256: 91c0c142c8fd67c73396bf9529e065e4558f96a5333c270e49d6eb4eba58bbea
-SHA512: 8425843a9b51d82e1ba97df227832efda558e14df203c889aa0cfa92531161b94ce6b20ab8a122b08e9192a253db34e2937d0cde84d1733541e78485d76ca720
+Size: 738864
+MD5sum: c59331cdc6cbea89c2ba8df06ca30ed8
+SHA1: 590c4bcdb41823248f47a4681e8ceb5cdaac9e1e
+SHA256: 620c56cd642f9243da40705ae98f3248a08df99967154e2765550e41336ce93e
+SHA512: 3fae09b70a1a67189e487f9d5bb126ec6b26f07505a5b2a4b4454b29c807f146ade9ba12a5564f844085d3c96fbc8db0dfe201052e969095cc6c0f16224d9597
 Description: Astra OS Windows mode
  Runs a real copy of Windows in the background, and shows each Windows
  app as an ordinary window on the Astra OS desktop and in Start. Windows
@@ -1491,11 +1492,11 @@ Depends: helper-scripts, adduser, moreutils, xz-utils, zsh-syntax-highlighting, 
 Conflicts: anon-base-files, diverts-etc++grub.d++10+-+linux
 Replaces: anon-base-files
 Filename: pool/main/dist-base-files_16.6-1+wildos1_all.deb
-Size: 202964
-MD5sum: de9b77ac8b6507a7dcabf4c9997e97ca
-SHA1: de091a9fb8610098fc0fe641542fc1d95797dd2d
-SHA256: ee4d64d4666088aad6de295a9467716455825a1ae3928ea48166b180773475e0
-SHA512: 9c4c386f564aa9a43b7b335ebae5a068cbd50f77b9a7f37e86e98ceefc3a2d0663464207026083c0fc2ee731452a4705e4f404f2cc374b21f4dc48d6be0b5841
+Size: 202240
+MD5sum: a24575afc9db5b6923c1b823aa67f1de
+SHA1: 9e20877d8deb00d6f2b153189597a764cb4299a4
+SHA256: b278ee6ba0ba8004470f20db853126269c069b7596d8f777d4f7803874a33db3
+SHA512: 93281b5f1b822418733fd0d19038cc3b275b6aefd050a99473c6846ad152fb4950ccaf7fe360f1a5776b08a4aa80d196f3f455d680b3563a171f8c561b94ecca
 Homepage: https://github.com/Kicksecure/dist-base-files
 Description: base files for distributions
  Grub config for more organized boot menu.
@@ -1542,11 +1543,11 @@ Depends: apparmor-profile-dist, apt-transport-tor, apt-utils, bootclockrandomiza
 Breaks: kicksecure-default-applications-cli, kicksecure-dependencies-cli, kicksecure-dependencies-system, kicksecure-recommended-cli
 Replaces: kicksecure-default-applications-cli, kicksecure-dependencies-cli, kicksecure-dependencies-system, kicksecure-recommended-cli
 Filename: pool/main/dist-general-cli_37.8-1+wildos1_all.deb
-Size: 91064
-MD5sum: d081254f1755b1597c53ab40df577b55
-SHA1: e02294e425f9bc213b62e6c9684926b91ee81400
-SHA256: 3e3f21db762890f0dd3677eab92ac856e95a899c5b6a662015a1661d0767380f
-SHA512: 444a63b5b761d5502e64dba7b435695b9d228701e697ff412846356c09dae39e50ab6be82ebf3cde7a4222438503ec435b31234772fa1364d38f0f5d2b54f3bf
+Size: 91052
+MD5sum: 39af17cc671f9212faeda61b893e7b9f
+SHA1: 1c6cb5a3aebc9d95db223135b5576139b85fd5ad
+SHA256: 465ccae0916ccf32b5e5b570792857cc150e5ba8861bcbf82ce58878dc0edff2
+SHA512: 5dd5b8b835223217544de784a8e46e4314a3f3ab6385c150a6c820465916959f1fdef577e4b55d42be80206b4ef47f7ad4effe2b122c3552ae4e9a08cbadbee5
 Homepage: https://github.com/Kicksecure/kicksecure-meta-packages
 Description: All systems, all hardware, command-line packages
  For all hardened systems.
@@ -1677,11 +1678,11 @@ Depends: evolution-data-server-core (<< 3.57), evolution-data-server-core (>= 3.
 Breaks: evolution-ews (<< 3.55.2)
 Replaces: evolution-ews (<< 3.55.2)
 Filename: pool/main/evolution-ews-core_3.56.1-1+wildos2_amd64.deb
-Size: 698916
-MD5sum: 6b4dbd2d9fd9f6b7b44d6ed0be7baf7b
-SHA1: bc63e006166027b58872267842622d192257ce0a
-SHA256: e6a2e49db33457d343d884f66dab198bb95140baa495cb0fd47ecd0dc289f698
-SHA512: 771acf5f94a254e535f0e30c138f9a12f5cc5a4a3ac41db345ae758005dadd475b5d8792f8a3d14fd471740668e03a765aa2e95a471c231dbc3a35a0dc8677eb
+Size: 698408
+MD5sum: 63855f4ceb8e95728d40486e4f1405ec
+SHA1: 1da6a93d1043aac6aef9b0a31077a04c5daf0575
+SHA256: fe8b3a5a9bb662a76e55e7d54980cd781e275aaafddcf890164b36014ebea048
+SHA512: 2474b791aa1f7535255024bae364786f917d2cf822a6f600421184ba9eb05fc744ab8f682746a5f0a42748caae88627a185357086b0925e76af89f0b68b8f6ac
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Exchange Web Services integration for GNOME
  This package allows GNOME apps other than Evolution to connect
@@ -2348,10 +2349,10 @@ Breaks: usability-misc (<< 3:31.7-1)
 Replaces: anon-shared-helper-scripts, anon-ws-leaktest, curl-scripts, python-guimessages, python3-guimessages, usability-misc (<< 3:31.7-1)
 Filename: pool/main/helper-scripts_55.4-1+wildos1_all.deb
 Size: 475256
-MD5sum: 3b905991218032300683461536fcd718
-SHA1: 58c88fc7f71d003ccd9a2c196f227c4003f2589d
-SHA256: eb6c830d48bdadbb5a21ad1d2e2cfa49d206262902705d37a1e0d36c4b9d12c4
-SHA512: 7ad6919d03c7c66be7e5dedc919e3b277f552dc3dcf0c7a2af54973ba229d8d278aa4b698d295c1e2ad4bd873454ebd5591a56ffee56c8d67755a1ec8fba7d7e
+MD5sum: 731b2dce2ccf5024de5c18a1cd880c98
+SHA1: 8f882a0fa5ed97d7b4c4135e38ff1c6a43bf045a
+SHA256: 763629453264e68c5ca449d319df36d6c4f608b951ba1070fab9abdad0fa27bb
+SHA512: cc10569b0891f19f5a536ad168ab3e8718ec0da3dbed8036fcbfdc9afde7e4914461715a81d767f8e896d0451c4a5af6af2651b12e600e12cc8f2cdeb0c3d3a0
 Homepage: https://github.com/Kicksecure/helper-scripts
 Description: Helper scripts useful for Linux Distributions
  Contains a script for curl progress bar in terminal. Includes another script
@@ -5730,11 +5731,11 @@ Depends: plymouth (= 24.004.60-5+wildos1), libc6 (>= 2.38), libcairo2 (>= 1.14.0
 Breaks: plymouth-themes (<< 0.9.2-5~)
 Replaces: plymouth-themes (<< 0.9.2-5~)
 Filename: pool/main/plymouth-label_24.004.60-5+wildos1_amd64.deb
-Size: 17264
-MD5sum: b72a5180315a5de10ca30d4ceb6af37c
-SHA1: 9914351c9da39358098f3166e338a75723cd50c9
-SHA256: a14c145f9d97b6b1317d38748139b279ce40282e80a5abf3895dedc72151f56f
-SHA512: c32be865a5fd2e5b78250db88e626cd95c0ffd73a81b107ec07b4ec34cf16b10f39908e89a001ae5d8ce96de6a3ac5a54d68658e1871b4b90fd1c2aa24529539
+Size: 17256
+MD5sum: ae059807ccab9ff85dbf70293b6ee3e7
+SHA1: cbdf1f43079b0cf076475e8082d9349bfb3d9c42
+SHA256: dba1382b7fa66286987e12d76dcf22c23a047988ce0c99b56f8f16fc5d46426d
+SHA512: 1dc7d622d0265ac3bb8d528d6ed5cb6f04fa26ea402ca7dfaeef47fdb8247ffd032bffd1ddb661047d107fa8ff2d8c2badc100b2fc155e6e87edf9a9a62886da
 Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
 Description: boot animation, logger and I/O multiplexer - label control
  Plymouth provides a boot-time I/O multiplexing framework - the most obvious
@@ -5759,11 +5760,11 @@ Suggests: desktop-base, plymouth-themes
 Breaks: mawk (<< 1.3.4), plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)
 Replaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)
 Filename: pool/main/plymouth_24.004.60-5+wildos1_amd64.deb
-Size: 141884
-MD5sum: 5e388f6a5eeca283c5125cc569924213
-SHA1: 346c5b0d4720642a6fc134c4c2b92261de3ee6a7
-SHA256: 33ac12ac95689ab7c7ab52828fe1bb254d72ad56baa7463dcd08075dd7f72c56
-SHA512: c52b6b14ad02bb84b2d6cdb1c7d0e699703785c26767d7a9e2071a679f8a9c11c379e51c9dc94e1eb29d5a1879cf2238ad5fa640a993983435392cdce3ff022a
+Size: 141980
+MD5sum: 5f4d830402f4629d10275ca97a5be358
+SHA1: f082fab346128f346d12a865bcbc5ac0d728b160
+SHA256: 827446f760323bae3da1b2b52a8382c783985d42f9ee70d2c3a1eadd67174cc0
+SHA512: 1f3874d392ab363460c5d9e69c42de7003452e5f1bd2c0534ebef1689d8be739b1fb840c0b0e40217349f5c40341e6c9ad9b1526ff815b52af1a289c2f7acf5b
 Homepage: https://www.freedesktop.org/wiki/Software/Plymouth
 Description: boot animation, logger and I/O multiplexer
  Plymouth provides a boot-time I/O multiplexing framework - the most obvious
@@ -6151,11 +6152,11 @@ Installed-Size: 400
 Depends: bc, helper-scripts, adduser, privleap, python3-stem, python3-dateutil, python3-socks, python3-sdnotify, python3-requests, python3, tor, util-linux-extra, libc6 (>= 2.38)
 Recommends: timesanitycheck, bootclockrandomization
 Filename: pool/main/sdwdate_29.6-1+wildos2_amd64.deb
-Size: 185444
-MD5sum: 0e292b8ec60036d5176bf59314c91464
-SHA1: 67d3906fa7f839b10d258435575f06b2972065af
-SHA256: 784dff02dd3a93b0e63c2ed47f2341dd24526fab5d96adf016773bc2a76e92ef
-SHA512: 75e99b827e46d55b0e221adeac143fb790c8d9636169c0df0bae627b77720626f38f9af3a84c8197adace0afc3202db089a5007fb6e94545c932b018f3221da7
+Size: 185448
+MD5sum: 91c2f5576fbe3fc714aba0f0e36cf859
+SHA1: a415908cce5627f47e6e558a11b9f00b5b79c1ee
+SHA256: ee3771a7a921d6c1ee8b209c66c1bb8ba27fdeef76b0867c03165e37adf313b9
+SHA512: 5e7a0a2b937c36cc7c687f99c1222f5f6422edf9e88523dbd6cf2811d9d7ba678f730cab86940d540abeed22a7e1414afa1f947b598f1d4b42b022f9fbfb8224
 Homepage: https://www.kicksecure.com/wiki/Sdwdate
 Description: Secure Distributed Network Time Synchronization
  Time keeping is crucial for security, privacy, and anonymity. Sdwdate is a Tor
@@ -6185,11 +6186,11 @@ Depends: adduser, apparmor-profile-dist, dmsetup, libcap2-bin, libglib2.0-bin, l
 Conflicts: security-misc
 Replaces: anon-gpg-tweaks, security-misc, swappiness-lowest, tcp-timestamps-disable
 Filename: pool/main/security-misc-shared_54.2-1+wildos4_amd64.deb
-Size: 635764
-MD5sum: f2a84fc0980b219fcd1c42af06c70577
-SHA1: f50411cc45b8fcef135230e0a8fbd18fec219d95
-SHA256: 7a13adb647190cd015a1347f7420b8f268413b3a80c593ee8d3d16e6e00422f1
-SHA512: 165304edbff6ee5c109f002bbeb4d8622cc917633a299cc2e77cac883072a27f7321ff70975594ab26b101b27da2c1c2220078c4db3d371c751f6cee27e40a17
+Size: 635800
+MD5sum: 60d38cae912f3dde45f44b4a2dba42c8
+SHA1: 8317fbdb1cc6bf695a72e7751dcdefd488c1a5b1
+SHA256: 5a3f306d9606eabc4a8d773df4440d6252e3670dc51eee8da5ec26e7ad780e24
+SHA512: c2b3bd05ea055ac6756a70aba8bba8097960737aa751facb0c3851f144cf858f2434582a53afe5acc9404b94bb52768c7ea669470162366e20bff7ff8eddd735
 Homepage: https://www.kicksecure.com/wiki/Security-misc
 Description: Enhances Miscellaneous Security Settings
  https://github.com/Kicksecure/security-misc/blob/master/README.md
@@ -6304,11 +6305,11 @@ Depends: policyrcd-script-zg2, adduser, python3, damngpl, helper-scripts (>= 3:3
 Conflicts: desktop-config-dist (<< 3:13.8-1)
 Replaces: gpl-sources-download, grub-screen-resolution, scurl
 Filename: pool/main/usability-misc_41.9-1+wildos1_all.deb
-Size: 245256
-MD5sum: 7cec666540d18ab60dbfb0ab4b10025a
-SHA1: 16ce0322efcbec2b3c13a26d55beaa08f1e4ddd4
-SHA256: 79b1f31d8ad3b54312eab3f6f09992a9237200b936a8d0964ee3a15a06eccfca
-SHA512: f02ca0d440b9fc6d376b621ad44f7a818e271908b009357067365336056eb4567495fb4e42073a359f0b19ffa5fe0b4703da2da140d42b470d8540c9d3adc253
+Size: 245252
+MD5sum: a58fa08f0f9704ebf9843ed1a3ade3c7
+SHA1: 0cbf3fa95bfb6e0d1768074938e3e299b2d3f531
+SHA256: 8080643a866712841bfffa79596f113ad53d5904d674039191601918257669b8
+SHA512: d38727ec0ea3d63fbe21194d45bc0a7b1769e77662e583897ff124cfbe4a3f9462d69ca845c7a6316e7f020b4854245798eb0886d5cf6a649499c7935f014611
 Homepage: https://github.com/Kicksecure/usability-misc
 Description: Misc usability improvements
  Enables auto login for user `user` in `lightdm`.

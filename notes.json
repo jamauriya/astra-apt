@@ -1,6 +1,27 @@
 {
   "builds": [
     {
+      "build": 48,
+      "date": "2026-12-27T22:50:00+05:30",
+      "items": [
+        { "category": "new", "text": "macOS Tahoe Launchpad + Spotlight launcher (980x684 translucent glass sheet, centered 440px Spotlight pill, airy 7-column 64px icon grid with spring hover zoom, and compact floating bottom capsule)." },
+        { "category": "improved", "text": "Enabled WallpaperAccentSync by default and fixed live wallpaper-hue glass tinting across Settings, Files, apps, Dock, menu bar, and all 8 themes (BlurStrength=13, Saturation=1.45)." },
+        { "category": "fixed", "text": "Converted Protected and all 9 other flyouts from hardcoded dark dialogs/background frames to borderless wallpaper-matched frosted Liquid Glass." },
+        { "category": "fixed", "text": "Permanently removed black drop shadows across WindowFrame, BarShadow, Panel, KWin roundcorners, Aurorae, Kvantum, GTK 3/4, Glass, Menu, and PinnedArea." }
+      ]
+    },
+    {
+      "build": 47,
+      "date": "2026-12-27T19:57:00+05:30",
+      "items": [
+        { "category": "new", "text": "macOS Tahoe Liquid Glass desktop: slim 32px frosted top menu bar, pure centred floating dock, 38px title bars with left traffic-light controls, GTK 3/4 alignment, and 5K Tahoe Day & Night wallpapers across all 8 themes." },
+        { "category": "new", "text": "Enabled signed live APT updates from https://apt.astra-os.cv with release notes in Settings." },
+        { "category": "fixed", "text": "Fixed critical installer bug (WButton.qml radius error) that hid Continue, Install, and navigation buttons; all 19/19 installer screens verified in Qt 6.8.2." },
+        { "category": "fixed", "text": "Fixed IndicatorButton duplicate-property crash, TrayRow/TrayButton top-bar overflow, upward tray context menu, winmode chip text clip, Files active-tab cutout alignment, Remote left traffic lights, and top-edge resize grips." },
+        { "category": "improved", "text": "Unified #181a22 dark and #f3f3f3 light window colors across Aurorae, KDE Colors, GTK, and Kvantum (20px menu blur), decoupled top bar from dock size, and removed unused org.astra.windowmotion effect." }
+      ]
+    },
+    {
       "build": 46,
       "date": "2026-12-26T22:48:00+05:30",
       "items": [

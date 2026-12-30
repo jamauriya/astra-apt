@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 17:43:26 +0000
+Date: Wed, 30 Dec 2026 17:22:42 +0000
 Description: Astra OS signed package updates
 Label: Astra OS
 Origin: Astra OS
 Suite: stable
 MD5Sum:
- 3f62921d4abca1c066471807eeb637ac              185 Release
- 7d5cf7e87ee3a0de5dfe1ee445ed0513           367496 main/binary-amd64/Packages
- 45357e2d8c9291521ec3ade6b0b23bf2            99732 main/binary-amd64/Packages.gz
+ 98a8059c6d8d50566ad5ff61360e58fc              185 Release
+ 55204871ec88c6e2a0f51c444d1297d5           367499 main/binary-amd64/Packages
+ 89da6a7a2308ca9f75c94b885e39ef2c            99720 main/binary-amd64/Packages.gz
 SHA1:
- 85138b9f135d90964114eb2947c951188e53edbe              185 Release
- 7004d610b1e7da292ea47f680a9f2be9f8b56fbd           367496 main/binary-amd64/Packages
- d5442048d885f7abaa752e1d1d173ef6396e4cfd            99732 main/binary-amd64/Packages.gz
+ 88f819b605b78e0bf2e119cf26bbaae9f64d74ac              185 Release
+ 3d63213c1bee8ad0c9c3e522293879cae69e2d86           367499 main/binary-amd64/Packages
+ cee5f35a08557c20e347ebcdc6b0bff77e904fa9            99720 main/binary-amd64/Packages.gz
 SHA256:
- 1f740f557d771cbc407c434ec642a7a4b4f8ff203edceb8fcbc3f8e6b6034d37              185 Release
- 6b66b8bdc2f1b38ef90483e54baf89bc70831f14affd74ecf6ecf4d52d54d2a8           367496 main/binary-amd64/Packages
- cb9af34b1d807070ebe349394e9563cea29561dc79a076a10fbb38c32e7aca22            99732 main/binary-amd64/Packages.gz
+ cf48515286c8b9d021610cea5ceb222face4ac4c7ae73cfdaffe3354cebe0036              185 Release
+ d28a57b13b7e431dbe4f0cc01e8c5f84c440a004ea14db8fc6fc6bc67d7eccf6           367499 main/binary-amd64/Packages
+ bd7b790cb2ef92f5ea5298aa0fb2ed0bedbf0dedd022a176ef2e97e0a3c34371            99720 main/binary-amd64/Packages.gz
 SHA512:
- 1c57e83f24250771800efad628cf9a5c8fa63744933ac8948c99a0c69a8c5d2f4f623a301d1ca2a2309faeb036ce28d183f829a4a2a36e5a81c6135594c22a48              185 Release
- 4476f57b736a1fa26bc5f3698f00db275020a498de9bb2f3e5ae58df236772df1bd41c99f897a62da812ec766f7349f93e749333458e8333605d94f051426b5b           367496 main/binary-amd64/Packages
- 6e59befcf33efc452368debe2fc24719b7391e3195b170e054bc9d562bfdfb6f2bfb81a98edd45a84d48884a91dd961383858e31e81015374abf427bb4ddad11            99732 main/binary-amd64/Packages.gz
+ 6b1a7f3143e5a581e2ac8034542ee175a2985d02652eeb346b938fc6a0c63fada4f397b6eb0856fc12b53316495967340073d29876e4b93ff4c3ae4534595e75              185 Release
+ 8490633b26985cdadebfec6bb8833486e1be45d816c94ad55b051fee26c7fa743ed6fc776cd92854d4f5ce86b9cd45b9cfe1af7cb149459ecc7d8b97eb6d6357           367499 main/binary-amd64/Packages
+ 5a9d554320fdc35c7333713f9abe5a64dbcd2d7d6d433c10d766488a6f87a09d6474459627d0047831736a1c55139a8cc94c33119091e57489852a98a8b38e19            99720 main/binary-amd64/Packages.gz
