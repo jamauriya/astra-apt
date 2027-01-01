@@ -1,6 +1,21 @@
 {
   "builds": [
     {
+      "build": 55,
+      "date": "2027-01-01T20:05:00+05:30",
+      "items": [
+        { "category": "new", "text": "Astra Pilot ChatGPT Sky-style Live Voice Mode with animated Voice Orb, VAD speech detection, Kokoro Sky + 8 voices, Space/orb barge-in, offline TinyASR STT, and on-demand ydotool socket." },
+        { "category": "new", "text": "Wallpaper-matched Start Menu & Floating Dock: live wallpaper aurora wash, vertical sheen, specular catch-light, Categories default view, 2-column list, 4 floating footer capsules, and 46px icons." },
+        { "category": "new", "text": "Pure OLED black #000000 theme tokens with balanced card elevation across Style, Card, Dynamic Island (Canvas.Image low RAM/GPU), Astra EdgeWidgets, and redesigned Startup Manager." },
+        { "category": "improved", "text": "Astra Store is now strictly on-demand (0 MB idle, prefetch timer disabled), and Astra SOC uses a virtualized table + parallel scan with OLED UI." },
+        { "category": "improved", "text": "ISO slimmed from 3.1 GB to 3.0 GB (removed ufw, timeshift, vlc, gimp, fonts-noto-cjk) plus removed 227 hollow squircle rim border paths across 140 SVG icons." },
+        { "category": "improved", "text": "Top Bar & taskbar polish: removed org.astra.protected, moved org.astra.updates beside Quick Settings, added lazy popup loading across Start/Downloads/QuickSettings/Tray." },
+        { "category": "fixed", "text": "Fixed Wi-Fi list overlap in Settings > Network (broken implicitHeight/textHeight override; rows now wrapped in Column with clipContent)." },
+        { "category": "fixed", "text": "Fixed square shadow/blur halo outside rounded Start Menu and popup curves (BlurBehindEffect disabled in plasmarc + WindowFrame force-clear on Show)." },
+        { "category": "fixed", "text": "Fixed 350ms login splash on Panel, showRecommendations readonly binding in StartMenu, security-notify icon, and hardened 14+ packages (Notepad++ Wine route, downgrade guards, EFI/PAM/thread-safety)." }
+      ]
+    },
+    {
       "build": 48,
       "date": "2026-12-27T22:50:00+05:30",
       "items": [
